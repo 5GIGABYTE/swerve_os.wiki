@@ -18,3 +18,6 @@ Then your boot menu is all ready to use.
 
 
 If you are on a Samsung or Hauwei watch this video I made of how to get the settings that you need. (INCLUDES TABLET ALSO)
+
+
+https://youtu.be/WqMhiCBjGvE
